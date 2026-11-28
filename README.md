@@ -43,11 +43,12 @@ El proyecto integra el modelado matemático, las analogías eléctricas de siste
 10. [Control PID y lazo cerrado](#pid)
 11. [Reproducción en Python](#python)
 12. [Resultados y verificación cruzada](#resultados)
-13. [Estructura del repositorio](#estructura)
-14. [Requisitos](#requisitos)
-15. [Conclusiones](#conclusiones)
-16. [Referencias](#referencias)
-17. [Declaración del uso de LLM](#llm)
+13. [Flujo de trabajo](#flujo)
+14. [Estructura del repositorio](#estructura)
+15. [Requisitos](#requisitos)
+16. [Conclusiones](#conclusiones)
+17. [Referencias](#referencias)
+18. [Declaración del uso de LLM](#llm)
 
 ---
 
@@ -393,24 +394,76 @@ La concordancia visual entre las simulaciones permite comparar las implementacio
 
 ---
 
+<a id="flujo"></a>
+## Flujo de trabajo
+
+El desarrollo del proyecto final se organizó en diferentes etapas, desde la selección del sistema fisiológico hasta la implementación del controlador PID y la comparación de los resultados computacionales.
+
+| Etapa | Actividad | Archivo correspondiente |
+|---|---|---|
+| 1 | Selección del sistema fisiológico y la enfermedad | Sistema musculoesquelético — Osteoporosis |
+| 2 | Representación fisiológica y analogía eléctrica | [BioRender](./Biorender%20PF.jpeg) |
+| 3 | Desarrollo matemático, funciones de transferencia, error y estabilidad | [Análisis matemático](./Osteoporosis%20Analisis%20Matem%C3%A1tico%20.pdf) |
+| 4 | Implementación del circuito eléctrico equivalente | [Modelo de Simulink](./SistemaProyectoFinal.slx) |
+| 5 | Desarrollo del cuadernillo computacional | [MATLAB Live Script](./ProyectoFinal.mlx) |
+| 6 | Sintonización del controlador PID | [PID Tuner](./Controlador%20ProyectoFinal.jpeg) |
+| 7 | Simulación del control, caso y tratamiento | [Resultados de MATLAB](./grafica_senales.pdf) |
+| 8 | Reproducción del modelo mediante Python | [Programa en Python](./ProyectoFinal.py) |
+| 9 | Comparación de resultados computacionales | [Gráfica de Python](./Grafica%20python.pdf) |
+| 10 | Documentación y presentación de resultados | [Cuadernillo en PDF](./ProyectoFinal.pdf) |
+
+### Diagrama de flujo
+
+```mermaid
+flowchart TD
+    A["Selección del sistema fisiológico"] --> B["Sistema musculoesquelético: Osteoporosis"]
+    B --> C["Analogía fisiológica y eléctrica"]
+    C --> D["Representación mediante BioRender"]
+    C --> E["Selección de parámetros del circuito"]
+    E --> F["Control sano"]
+    E --> G["Caso osteoporosis"]
+    F --> H["Desarrollo matemático"]
+    G --> H
+    H --> I["Ecuaciones integro-diferenciales"]
+    H --> J["Funciones de transferencia"]
+    H --> K["Análisis del error y estabilidad"]
+    I --> L["Implementación en MATLAB y Simulink"]
+    J --> L
+    K --> L
+    L --> M["Sintonización del controlador PID"]
+    M --> N["Simulación en lazo cerrado"]
+    N --> O["Resultados mediante MATLAB"]
+    N --> P["Reproducción mediante Python"]
+    O --> Q["Comparación: Control, Caso y Tratamiento"]
+    P --> Q
+    Q --> R["Análisis de resultados y conclusiones"]
+    R --> S["Documentación en GitHub"]
+```
+
+El flujo de trabajo permite establecer una relación entre el modelo fisiológico, su representación eléctrica, el desarrollo matemático y las simulaciones computacionales, con la finalidad de comparar la respuesta del caso de osteoporosis con la respuesta del control sano y evaluar el comportamiento del tratamiento mediante el controlador PID.
+
+[Volver al contenido](#contenido)
+
+---
+
 <a id="estructura"></a>
 ## Estructura del repositorio
 
 | Archivo | Descripción |
 |---|---|
-| README.md | Documentación general del proyecto |
-| Osteoporosis Analisis Matemático .pdf | Documento de análisis matemático |
-| ProyectoFinal.mlx | Cuadernillo computacional de MATLAB |
-| ProyectoFinal.pdf | Documento del cuadernillo |
-| SistemaProyectoFinal.slx | Modelo de Simulink |
-| ProyectoFinal.py | Programa de simulación en Python |
-| grafica_senales.pdf | Resultados obtenidos mediante MATLAB |
-| Python.pdf | Resultados obtenidos mediante Python |
-| Grafica python.pdf | Gráfica adicional de Python |
-| Controlador ProyectoFinal.jpeg | Sintonización del controlador PID |
-| Biorender PF.jpeg | Representación fisiológica |
-| CITATION.cff | Información para citar el repositorio |
-| LICENSE | Licencia del repositorio |
+| [README.md](./README.md) | Documentación general del proyecto |
+| [Osteoporosis Analisis Matemático .pdf](./Osteoporosis%20Analisis%20Matem%C3%A1tico%20.pdf) | Documento de análisis matemático |
+| [ProyectoFinal.mlx](./ProyectoFinal.mlx) | Cuadernillo computacional de MATLAB |
+| [ProyectoFinal.pdf](./ProyectoFinal.pdf) | Documento del cuadernillo |
+| [SistemaProyectoFinal.slx](./SistemaProyectoFinal.slx) | Modelo de Simulink |
+| [ProyectoFinal.py](./ProyectoFinal.py) | Programa de simulación en Python |
+| [grafica_senales.pdf](./grafica_senales.pdf) | Resultados obtenidos mediante MATLAB |
+| [Python.pdf](./Python.pdf) | Resultados obtenidos mediante Python |
+| [Grafica python.pdf](./Grafica%20python.pdf) | Gráfica adicional de Python |
+| [Controlador ProyectoFinal.jpeg](./Controlador%20ProyectoFinal.jpeg) | Sintonización del controlador PID |
+| [Biorender PF.jpeg](./Biorender%20PF.jpeg) | Representación fisiológica |
+| [CITATION.cff](./CITATION.cff) | Información para citar el repositorio |
+| [LICENSE](./LICENSE) | Licencia BSD-2-Clause del repositorio |
 
 [Volver al contenido](#contenido)
 
@@ -485,6 +538,7 @@ El modelo de lenguaje se utilizó como herramienta de apoyo académico, conceptu
 - Selección y justificación de la señal de entrada.
 - Identificación de posibles fuentes bibliográficas.
 - Organización y redacción del archivo README.md.
+- Organización del flujo de trabajo y elaboración del diagrama correspondiente.
 
 ### 4. Fuentes bibliográficas sugeridas, verificadas y utilizadas
 
