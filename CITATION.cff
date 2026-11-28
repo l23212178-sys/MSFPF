@@ -1,0 +1,41 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: >-
+  Proyecto Final — Modelado y control del sistema
+  musculoesquelético (Osteoporosis)
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Osmar
+    family-names: Armenta
+    email: l23212178@tectijuana.edu.mx
+    affiliation: TecNM/ IT Tijuana
+  - affiliation: TecNM/ IT Tijuana
+    given-names: Javier
+    family-names: Vazquez
+    email: L23212242@tectijuana.edu.mx
+  - given-names: Mariant
+    family-names: Reyes
+    affiliation: TecNM/ IT Tijuana
+    email: L23212228@tectijuana.edu.mx
+repository-code: 'https://github.com/l23212178-sys/MSFPF'
+keywords:
+  - sistema musculoesquelético
+  - osteoporosis
+  - mineralización ósea
+  - circuito RLC
+  - función de transferencia
+  - controlador PID
+  - MATLAB
+  - Simulink
+  - Simscape Electrical
+  - Python
+  - BioRender
+  - simulación in silico
+license: BSD-2-Clause
+version: '1.0'
+date-released: '2026-11-27'
