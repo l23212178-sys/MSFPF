@@ -126,7 +126,7 @@ En el individuo con osteoporosis puede existir un desequilibrio entre la formaci
 ### Representación fisiológica mediante BioRender
 
 <p align="center">
-  <img src="BioRender.png" width="850">
+  <img src="./Biorender%20PF.jpeg" alt="Modelo fisiológico del sistema musculoesquelético" width="850">
 </p>
 
 *Figura 1. Representación fisiológica del sistema musculoesquelético en condiciones de control y caso.*
@@ -166,16 +166,6 @@ Los valores de los componentes fueron seleccionados de manera heurística para g
 
 La analogía eléctrica es de carácter fenomenológico y didáctico, por lo que los valores eléctricos no corresponden directamente a mediciones clínicas de densidad mineral ósea.
 
-### Circuito eléctrico equivalente
-
-<p align="center">
-  <img src="Circuito.png" width="750">
-</p>
-
-*Figura 2. Circuito eléctrico equivalente del sistema musculoesquelético.*
-
-[Bitácora del proyecto final](Proyecto_00_Bitacora.pdf)
-
 [Volver al contenido](#contenido)
 
 ---
@@ -185,7 +175,9 @@ La analogía eléctrica es de carácter fenomenológico y didáctico, por lo que
 
 ### 1. Ecuaciones integro-diferenciales
 
-<!-- Agregar aquí el desarrollo matemático realizado por los integrantes mediante las leyes de Kirchhoff. -->
+El desarrollo matemático correspondiente se encuentra en el siguiente documento:
+
+[Análisis matemático del sistema musculoesquelético](./Osteoporosis%20Analisis%20Matem%C3%A1tico%20.pdf)
 
 ### 2. Función de transferencia general
 
@@ -290,25 +282,10 @@ El modelo del sistema musculoesquelético se implementó mediante herramientas d
 
 ### Archivos de simulación
 
-- [Cuadernillo de MATLAB](ProyectoFinal.mlx)
-- [Modelo de Simulink](SistemaProyectoFinal.slx)
-- [Gráfica de resultados de MATLAB](grafica_senales.pdf)
-
-### Modelo implementado en Simulink
-
-<p align="center">
-  <img src="Simulink.png" width="850">
-</p>
-
-*Figura 3. Implementación del sistema musculoesquelético en Simulink.*
-
-### Resultados obtenidos mediante MATLAB
-
-<p align="center">
-  <img src="grafica_senales.png" width="850">
-</p>
-
-*Figura 4. Comparación de las respuestas del control sano, caso osteoporosis y tratamiento mediante MATLAB.*
+- [Cuadernillo de MATLAB](./ProyectoFinal.mlx)
+- [Cuadernillo de MATLAB en PDF](./ProyectoFinal.pdf)
+- [Modelo de Simulink](./SistemaProyectoFinal.slx)
+- [Gráfica de resultados de MATLAB](./grafica_senales.pdf)
 
 [Volver al contenido](#contenido)
 
@@ -332,11 +309,7 @@ La sintonización se realizó mediante la herramienta PID Tuner de MATLAB.
 | Ganancia derivativa | $K_D$ | 0.62062 |
 | Coeficiente del filtro | $N$ | 30273.7019 |
 
-<p align="center">
-  <img src="Controlador%20ProyectoFinal.jpeg" width="850">
-</p>
-
-*Figura 5. Sintonización del controlador PID mediante PID Tuner.*
+[Consultar sintonización del controlador PID](./Controlador%20ProyectoFinal.jpeg)
 
 ### Características de la respuesta del controlador
 
@@ -377,19 +350,11 @@ La simulación permite visualizar cuatro señales:
 - Respuesta del caso de osteoporosis.
 - Respuesta del tratamiento mediante el controlador PID.
 
-### Archivo de simulación
+### Archivos de simulación y resultados
 
-[ProyectoFinal.py](ProyectoFinal.py)
-
-### Resultados obtenidos mediante Python
-
-<p align="center">
-  <img src="Python.png" width="850">
-</p>
-
-*Figura 6. Respuesta del sistema musculoesquelético mediante Python.*
-
-[Gráfica de Python en formato PDF](Python.pdf)
+- [Programa de simulación en Python](./ProyectoFinal.py)
+- [Resultados de Python en PDF](./Python.pdf)
+- [Gráfica de Python](./Grafica%20python.pdf)
 
 [Volver al contenido](#contenido)
 
@@ -434,19 +399,18 @@ La concordancia visual entre las simulaciones permite comparar las implementacio
 | Archivo | Descripción |
 |---|---|
 | README.md | Documentación general del proyecto |
-| Proyecto_00_Bitacora.pdf | Bitácora del proyecto final |
+| Osteoporosis Analisis Matemático .pdf | Documento de análisis matemático |
 | ProyectoFinal.mlx | Cuadernillo computacional de MATLAB |
+| ProyectoFinal.pdf | Documento del cuadernillo |
 | SistemaProyectoFinal.slx | Modelo de Simulink |
 | ProyectoFinal.py | Programa de simulación en Python |
 | grafica_senales.pdf | Resultados obtenidos mediante MATLAB |
 | Python.pdf | Resultados obtenidos mediante Python |
-| Grafica python(1).pdf | Gráfica adicional de Python |
+| Grafica python.pdf | Gráfica adicional de Python |
 | Controlador ProyectoFinal.jpeg | Sintonización del controlador PID |
-| grafica_senales.png | Imagen de los resultados de MATLAB |
-| Python.png | Imagen de los resultados de Python |
-| BioRender.png | Representación fisiológica |
-| Circuito.png | Circuito eléctrico equivalente |
-| Simulink.png | Implementación en Simulink |
+| Biorender PF.jpeg | Representación fisiológica |
+| CITATION.cff | Información para citar el repositorio |
+| LICENSE | Licencia del repositorio |
 
 [Volver al contenido](#contenido)
 
